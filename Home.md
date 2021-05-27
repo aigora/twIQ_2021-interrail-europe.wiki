@@ -151,4 +151,5 @@ int horarioNoche(){
 }
 ```
 Por último, el pasajero tendrá que elegir el tipo de asiento en el que quiere viajar (turista o turista plus) y la fecha del billete de ida.
-Este proceso se repetirá a la hora de elegir el tren de regreso. 
+
+Todo este proceso se repetirá a la hora de elegir el tren de regreso. 
