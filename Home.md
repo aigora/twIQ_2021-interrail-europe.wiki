@@ -156,5 +156,6 @@ Todo este proceso se repetirá a la hora de elegir el tren de regreso.
 Cuando el usuario termina el proceso de compra, se le muestra un resumen de su compra.
 
 ![](https://github.com/aigora/twIQ_2021-interrail-europe/blob/master/images/Resumen%20compra.png)
+
 Posteriormente, el pasajero debera proporcionar sus datos (nombre,apellido,telefono), y se guardara en un vector de estructuras.
 En el fichero   se guardara el nombre,apellido ,la fecha de ida/vuelta y el lugar de destino
