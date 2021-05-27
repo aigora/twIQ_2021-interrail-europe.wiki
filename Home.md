@@ -72,3 +72,32 @@ A continuación, se le preguntará la edad al pasajero para poder aplicar tarifa
   		}
 	}
 ```
+
+Una vez introducida la edad, se le preguntará la preferencia horaria donde podrá elegir entre mañana, tarde y noche, A partir de ahí, tendrá que seleccionar una hora concreta. 
+
+````
+int horarioManiana(){
+	int hora;
+	printf("\n1- 7:30\n");
+	printf("2- 10:30\n");
+	printf("3- 12:30\n");
+	scanf("%d",&hora);
+	return hora;
+}
+int horarioTarde(){
+	int hora;
+	printf("\n1- 15:30\n");
+	printf("2- 17:15\n");
+	printf("3- 19:15\n");
+	scanf("%d",&hora);
+	return hora;
+}
+int horarioNoche(){
+	int hora;
+	printf("1- 12:30\n");
+	printf("2- 2:30\n");
+	printf("3- 4:30\n");
+	scanf("%d",&hora);
+	return hora;
+}
+```
