@@ -177,5 +177,7 @@ El proceso de esta opción es igual que el del caso anterior pero sin tener en c
 
 En esta opción, el usuario tiene la posibilidad de ver los distintos precios del equipaje, para ello hemos utilizado un fichero llamado `equipaje.txt`.
 
+![](https://github.com/aigora/twIQ_2021-interrail-europe/blob/master/images/Equipaje.png)
+
 ### 5. SALIR
 
