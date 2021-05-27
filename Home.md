@@ -165,4 +165,5 @@ Para realizar el pago el usuario puede elegir entre tarjeta de crédito o Paypal
 - Número de tarjeta
 - CVC
 - Fecha de caducidad
+
 En caso de escoger la opción de pago vía Paypal, tendrá que introducir el número de teléfono y su clave, la clave se pedirá dos veces para comprobar que es la misma.
