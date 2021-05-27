@@ -25,7 +25,7 @@ En esta opción, el usuario primeramente debe registrarse introduciendo un nombr
 Después de completar el registro, el usuario deberá introducir el número de billetes que desea comprar, a continuación se le muestra la lista de los destinos y deberá marcar uno de ellos. Según el destino seleccionado los billetes tendrán un precio diferente. Al precio inicial de los billetes se le iran añadiendo ciertos complementos como la hora del vuelo, el tipo de asiento etc
 
 La función `float precioBilletes(int ciudad,int billetes)` calcula el precio inicial según el país escogido
-#### **CÓDIGO UTILIZADO**:
+#### **CÓDIGO UTILIZADO**: La función recibe el número de billetes y el número de destino (los países están numerados) y calcula el precio total inicial
 ```
 float precioBilletes(int ciudad,int nbilletes){
 	float coste;
