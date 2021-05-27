@@ -41,7 +41,7 @@ float precioBilletes(int ciudad,int nbilletes){
 	return coste;
 }
 ```
-A continuación, se le preguntará la edad al pasajero para poder aplicar tarifas de descuento 
+A continuación, se le preguntará la edad al pasajero para poder aplicar tarifas de descuento. 
 
 ```
 	for(i=0;i<nbilletes;i++){
@@ -72,10 +72,59 @@ A continuación, se le preguntará la edad al pasajero para poder aplicar tarifa
   		}
 	}
 ```
-
+Después el usuario tendrá que elegir si desea o no facturar su equipaje.
+```
+for(i=0;i<nbilletes;i++){
+	do{
+    printf("\nDesea facturar el equipaje  %d? Pulse 1- Si, 2- No\n",i+1);
+    scanf("%d",&equipaje);
+    }while(equipaje!=1&&equipaje!=2);
+    
+    if(equipaje==1){
+      
+      do{
+      printf("\nIntroduzca el numero de bultos que desea facturar\n");
+      scanf("%d",&bultos);
+      
+       if(bultos>2){
+       printf("\nLe recordamos que no es posible facturar mas de 2 bultos por persona\n");
+        }
+    }while(bultos>2);
+    
+        printf("\n Introduzca la informacion de su equipaje\n");
+    
+      for(j=0;j<bultos;j++){
+       printf("Introduzca el peso en kg del bulto %d: ",j+1);
+       scanf("%f",&peso);
+       if(peso<5){
+       	printf("El precio del equipaje es gratis");
+	   }
+       if(peso>=5&&peso<9){
+       precio+=10; 
+        }
+       if(peso>=9&&peso<15){
+       precio+=20;
+        }
+       if(peso>=15&&peso<=25){
+       precio+=30; 
+        }
+       printf("\nBillete de ida: %.2f euros actualmente\n",precio);
+      if(peso>26)
+       printf("\nLo sentimos, el bulto %d no puede ser transpotado por sobrepeso\n",j+1);
+      else
+      printf("\nEl bulto %d sera transportado\n",j+1);
+    
+        }
+    }else if(equipaje==2){
+     printf("\nUsted ha elegido no facturar\n");
+    }else{
+    printf ("\nError. La opcion no es correcta\n");
+    }
+    }while(equipaje>=3);
+```
 Una vez introducida la edad, se le preguntará la preferencia horaria donde podrá elegir entre mañana, tarde y noche, A partir de ahí, tendrá que seleccionar una hora concreta. 
 
-````
+```
 int horarioManiana(){
 	int hora;
 	printf("\n1- 7:30\n");
