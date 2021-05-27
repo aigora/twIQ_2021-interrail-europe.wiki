@@ -3,8 +3,12 @@
 
 Bienvenido a nuestro buscador de trenes, AVEU, el cual se adapta a todas las necesidades del usuario.
 En primer lugar, el usuario tendrá acceso a un menú que consta de cinco opciones:
-1. Mostrar todos los recorridos.
-2. Compra de billetes de tren de ida y vuelta.
-3. Compra de billetes de tren de ida.
-4. Ver precio del equipaje.
-5. Salir.
+```
+    printf("\nMENU");
+    printf("\n1. Mostrar todos los recorridos");
+    printf("\n2. Compra de billetes de tren de ida y vuelta");
+    printf("\n3. Compra de billetes de tren de ida");
+    printf("\n4. Ver precio del equipaje.");
+    printf("\n5. Salir\n");
+```
+
