@@ -122,7 +122,7 @@ for(i=0;i<nbilletes;i++){
     }
     }while(equipaje>=3);
 ```
-Una vez introducida la edad, se le preguntará la preferencia horaria donde podrá elegir entre mañana, tarde y noche, A partir de ahí, tendrá que seleccionar una hora concreta. 
+Una vez introducida la edad, se le preguntará la preferencia horaria donde podrá elegir entre mañana, tarde y noche. A partir de ahí, tendrá que seleccionar una hora concreta. 
 
 ```
 int horarioManiana(){
