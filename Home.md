@@ -191,4 +191,4 @@ Si pulsamos 5, en este caso el programa te pregunta si quieres salir de la aplic
 
 
 
-![](https://github.com/aigora/twIQ_2021-interrail-europe/blob/master/images/Diagrama%20de%20Flujo%207.png)
+![](https://github.com/aigora/twIQ_2021-interrail-europe/blob/master/images/Diagrama%20de%20Flujo.png)
