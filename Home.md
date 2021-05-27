@@ -150,3 +150,4 @@ int horarioNoche(){
 	return hora;
 }
 ```
+Por último, el pasajero tendrá que elegir el tipo de asiento en el que quiere viajar (turista o turista plus) y la fecha del billete de ida. 
