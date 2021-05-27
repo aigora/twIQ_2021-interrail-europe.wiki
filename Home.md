@@ -13,4 +13,5 @@ En primer lugar, el usuario tendrá acceso a un menú que consta de cinco opcion
 ```
 ### 1. MOSTRAR TODOS LOS RECORRIDOS:
 En esta opción el usuario tiene la posibilidad de ver los distintos destinos disponibles. Para hemos usado un fichero llamado `destinos.txt`
+
 ![](https://github.com/aigora/twIQ_2021-interrail-europe/blob/master/images/Destinos.png)
