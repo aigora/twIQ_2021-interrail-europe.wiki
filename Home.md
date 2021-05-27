@@ -41,3 +41,4 @@ float precioBilletes(int ciudad,int nbilletes){
 	return coste;
 }
 ```
+A continuación, se le preguntará la edad al pasajero para poder aplicar tarifas de descuento. 
