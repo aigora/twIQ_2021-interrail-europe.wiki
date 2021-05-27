@@ -20,7 +20,6 @@ En esta opción el usuario tiene la posibilidad de ver los distintos destinos di
 En esta opción, el usuario primeramente debe registrarse introduciendo un nombre de usuario, y en caso de tener números o signos serán eliminados, esto lo realiza la función `char EliminarCaracteres(char str[])`
 ![](https://github.com/aigora/twIQ_2021-interrail-europe/blob/master/images/eliminar%20caracteres.png)
 
-#### **CÓDIGO UTILIZADO**: 
-La función recibe una cadena de caracteres.En ella se comprueba el rango entre 97 y 122 que son las minúsculas de la tabla ASCII; en caso de que el valor esté entre 65 y 90, nos indica que estamos en el rango de las mayúsculas y las borrará, y en el caso de tener números o signos del tipo asteriscos,suma,multiplicación... también los borrará.
+#### **CÓDIGO UTILIZADO**:  La función recibe una cadena de caracteres.En ella se comprueba el rango entre 97 y 122 que son las minúsculas de la tabla ASCII; en caso de que el valor esté entre 65 y 90, nos indica que estamos en el rango de las mayúsculas y las borrará, y en el caso de tener números o signos del tipo asteriscos,suma,multiplicación... también los borrará.
 
 
