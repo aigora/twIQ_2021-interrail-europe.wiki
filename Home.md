@@ -22,5 +22,6 @@ En esta opción, el usuario primeramente debe registrarse introduciendo un nombr
 
 #### **CÓDIGO UTILIZADO**:  La función recibe una cadena de caracteres.En ella se comprueba el rango entre 97 y 122 que son las minúsculas de la tabla ASCII; en caso de que el valor esté entre 65 y 90, nos indica que estamos en el rango de las mayúsculas y las borrará, y en el caso de tener números o signos del tipo asteriscos,suma,multiplicación... también los borrará.
 
-Después de completar el registro, el usuario deberá introducir el número de billetes que desea comprar, a continuación se le muestra la lista de los destinos y deberá marcar uno de ellos. Segun el destino seleccionado los billetes tendrán un precio diferente. Al precio inicial de los billetes se le iran añadiendo ciertos complementos como la hora del vuelo, el tipo de asiento etc
+Después de completar el registro, el usuario deberá introducir el número de billetes que desea comprar, a continuación se le muestra la lista de los destinos y deberá marcar uno de ellos. Según el destino seleccionado los billetes tendrán un precio diferente. Al precio inicial de los billetes se le iran añadiendo ciertos complementos como la hora del vuelo, el tipo de asiento etc
 
+La función `float precioBilletes(int ciudad,int billetes)` calcula el precio inicial según el país escogido
