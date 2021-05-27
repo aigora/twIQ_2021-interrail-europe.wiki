@@ -153,3 +153,4 @@ int horarioNoche(){
 Por último, el pasajero tendrá que elegir el tipo de asiento en el que quiere viajar (turista o turista plus) y la fecha del billete de ida.
 
 Todo este proceso se repetirá a la hora de elegir el tren de regreso. 
+Cuando el usuario termina el proceso de compra, se le muestra un resumen de su compra.
