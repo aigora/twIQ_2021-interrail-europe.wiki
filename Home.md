@@ -154,3 +154,4 @@ Por último, el pasajero tendrá que elegir el tipo de asiento en el que quiere 
 
 Todo este proceso se repetirá a la hora de elegir el tren de regreso. 
 Cuando el usuario termina el proceso de compra, se le muestra un resumen de su compra.
+![](https://github.com/aigora/twIQ_2021-interrail-europe/blob/master/images/Resumen%20compra.png)
