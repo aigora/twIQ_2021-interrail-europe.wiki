@@ -11,5 +11,5 @@ En primer lugar, el usuario tendrá acceso a un menú que consta de cinco opcion
     printf("\n4. Ver precio del equipaje.");
     printf("\n5. Salir\n");
 ```
-#### 1. MOSTRAR TODOS LOS RECORRIDOS:
+## 1. MOSTRAR TODOS LOS RECORRIDOS:
 
