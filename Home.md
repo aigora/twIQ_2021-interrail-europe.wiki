@@ -168,11 +168,14 @@ Para realizar el pago el usuario puede elegir entre tarjeta de crédito o Paypal
 
 ![](https://github.com/aigora/twIQ_2021-interrail-europe/blob/master/images/Pago%20tarjeta.png)
 
-En caso de escoger la opción de pago vía Paypal, tendrá que introducir el número de teléfono y su clave, la clave se pedirá dos veces para comprobar que es la misma.
+En caso de escoger la opción de pago vía Paypal, tendrá que introducir el número de teléfono y su clave, la clave se pedirá dos veces para comprobar qué es la misma.
 
 ### 3. COMPRA DE BILLETES DE TREN DE IDA: 
 El proceso de esta opción es igual que el del caso anterior pero sin tener en cuenta el tren de regreso.
 
 ### 4. VER PRECIO DEL EQUIPAJE
 
+En esta opción, el usuario tiene la posibilidad de ver los distintos precios del equipaje, para ello hemos utilizado un fichero llamado `equipaje.txt`.
+
+### 5. SALIR
 
