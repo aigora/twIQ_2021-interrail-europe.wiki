@@ -41,4 +41,34 @@ float precioBilletes(int ciudad,int nbilletes){
 	return coste;
 }
 ```
-A continuación, se le preguntará la edad al pasajero para poder aplicar tarifas de descuento. 
+A continuación, se le preguntará la edad al pasajero para poder aplicar tarifas de descuento 
+
+```
+	for(i=0;i<nbilletes;i++){
+		printf("Introduzca la edad del pasajero:");
+		scanf("%d",&edad);
+		
+		if (edad>=0 &&edad <=6){
+  		printf("\nSe aplica la Tarifa Baby\n");
+  		printf("\nSe aplica un descuento del 50 por ciento\n");
+  		descuento=(precio2/nbilletes)*0.5;
+  		precio -= descuento;
+  	 	printf("\nBillete/s de ida: %.2f euros actualmente\n",precio);
+  		}else if (edad>=6 && edad<=12){
+  		printf("\nSe aplica la Tarifa Children\n");
+  		printf("\nSe aplica un descuento del 30 por ciento\n");
+  		descuento=(precio2/nbilletes)*0.3;
+  		precio-= descuento;
+  		printf("\nBillete/s de ida: %.2f euros actualmente\n",precio);
+  		}else if(edad>=13 && edad<=60){
+  		printf("\nNo se aplican descuentos\n");
+  		printf("\nBillete/s de ida: %.2f euros actualmente\n",precio);
+  		}else{
+  		printf("\nSe aplica la Tarifa Senior\n");
+  		printf("\nSe aplica un descuento del 30 por ciento\n");
+  		descuento=(precio2/nbilletes)*0.3;
+  		precio -= descuento;
+  		printf("\nBillete/s de ida: %.2f euros actualmente\n",precio);
+  		}
+	}
+```
