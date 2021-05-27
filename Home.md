@@ -167,3 +167,10 @@ Para realizar el pago el usuario puede elegir entre tarjeta de crédito o Paypal
 - Fecha de caducidad
 
 En caso de escoger la opción de pago vía Paypal, tendrá que introducir el número de teléfono y su clave, la clave se pedirá dos veces para comprobar que es la misma.
+
+### 3. COMPRA DE BILLETES DE TREN DE IDA: 
+El proceso de esta opción es igual que el del caso anterior pero sin tener en cuenta el tren de regreso.
+
+### 4. VER PRECIO DEL EQUIPAJE
+
+
