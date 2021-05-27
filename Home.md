@@ -181,3 +181,4 @@ En esta opción, el usuario tiene la posibilidad de ver los distintos precios de
 
 ### 5. SALIR
 
+Si pulsamos 5, en este caso el programa te pregunta si quieres salir de la aplicación; en caso afirmativo el usuario deberá pulsar 1 y su sesión se cerrará y en caso contrario deberá pulsar 2, en este caso se le redirigirá al menú principal.
